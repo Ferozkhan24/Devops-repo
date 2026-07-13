@@ -1,4 +1,3 @@
 # Ignore local database backup files
-db_backup.sh
 backup_strategy.md
 backups/
